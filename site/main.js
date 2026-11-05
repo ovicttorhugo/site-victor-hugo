@@ -372,9 +372,60 @@
   var pfCta = pfPanel.querySelector('[data-tab-link]');
   if (pfCta) pfCta.addEventListener('click', closePortfolio);
 
+  /* ---------- Cards da página inicial que abrem as fotos dos eventos ---------- */
+  document.querySelectorAll('[data-open]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var alvo = document.getElementById(btn.getAttribute('data-open'));
+      if (alvo) alvo.click();
+    });
+  });
+
   /* ---------- Quiz de qualificação (Contato) ---------- */
   if (SITE_CONFIG.contatoAtivo) {
     initQuiz();
+    initQuickMap();
+  } else {
+    var quickBloco = document.getElementById('mapa-rapido-bloco');
+    if (quickBloco) quickBloco.remove();
+  }
+
+  /* Mapeamento rápido do fim da página inicial: duas perguntas + contato */
+  function initQuickMap() {
+    var bloco = document.getElementById('mapa-rapido-bloco');
+    if (!bloco) return;
+    var respostas = {};
+    var erro = bloco.querySelector('#qq-error');
+
+    bloco.querySelectorAll('[data-quick-group]').forEach(function (group) {
+      var key = group.getAttribute('data-quick-group');
+      group.querySelectorAll('.quiz-option').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          group.querySelectorAll('.quiz-option').forEach(function (b) { b.classList.remove('selected'); });
+          btn.classList.add('selected');
+          respostas[key] = btn.getAttribute('data-value');
+        });
+      });
+    });
+
+    function mostrarErro(msg) {
+      erro.textContent = msg;
+      erro.hidden = false;
+    }
+
+    bloco.querySelector('#qq-send').addEventListener('click', function () {
+      var nome = bloco.querySelector('#qq-nome').value.trim();
+      var wpp = bloco.querySelector('#qq-whatsapp').value.trim();
+      if (!nome || !wpp) return mostrarErro('Preencha nome e WhatsApp para enviar.');
+      if (!bloco.querySelector('#qq-consent').checked) return mostrarErro('Confirme que concorda em ser contatado para enviar.');
+      erro.hidden = true;
+
+      var linhas = ['Olá, Victor! Fiz o mapeamento rápido no seu site.', '', 'Nome: ' + nome, 'WhatsApp: ' + wpp];
+      if (respostas.objetivo) linhas.push('Quero: ' + respostas.objetivo);
+      if (respostas.urgencia) linhas.push('Quando: ' + respostas.urgencia);
+
+      var numero = SITE_CONFIG.whatsappNumero.replace(/\D/g, '');
+      window.open('https://wa.me/' + numero + '?text=' + encodeURIComponent(linhas.join('\n')), '_blank', 'noopener');
+    });
   }
 
   function initQuiz() {

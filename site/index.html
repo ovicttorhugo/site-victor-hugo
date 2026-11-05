@@ -102,9 +102,141 @@
         <div class="stat-label">Grupo de formação · Assessoria</div>
       </div>
     </div>
-    <div class="hero-photo-wrap" data-reveal>
-      <div class="hero-photo-box">
-        <img src="img/foto-victor.jpg" alt="Foto de Victor Hugo" class="hero-photo">
+    <!-- Na prática: o que eu faço -->
+    <div class="home-block">
+      <p class="eyebrow" data-reveal>Na prática</p>
+      <h2 class="home-title" data-reveal>O que eu faço por quem atendo</h2>
+      <div class="home-grid">
+        <div class="home-card" data-reveal style="transition-delay:0ms">
+          <span class="home-card-num">01</span>
+          <h3>Explico antes de você aplicar</h3>
+          <p>Como o produto funciona, quanto ele custa e em quanto tempo o dinheiro pode voltar pra sua mão.</p>
+        </div>
+        <div class="home-card" data-reveal style="transition-delay:80ms">
+          <span class="home-card-num">02</span>
+          <h3>Comparo alternativas</h3>
+          <p>Coloco lado a lado opções parecidas para o mesmo objetivo, olhando prazo, liquidez e custo de cada uma.</p>
+        </div>
+        <div class="home-card" data-reveal style="transition-delay:160ms">
+          <span class="home-card-num">03</span>
+          <h3>Acompanho depois</h3>
+          <p>Mudou de emprego, abriu empresa, teve filho? A gente revisa o plano junto.</p>
+        </div>
+        <div class="home-card" data-reveal style="transition-delay:240ms">
+          <span class="home-card-num">04</span>
+          <h3>Falo quanto eu ganho</h3>
+          <p>A Resolução CVM 178 (art. 23) me obriga a explicar como sou remunerado em cada produto. É só perguntar.</p>
+        </div>
+      </div>
+      <p class="home-note" data-reveal>Pela mesma norma, assessor não faz consultoria, não administra carteira e não promete rentabilidade.</p>
+    </div>
+
+    <!-- Artigos recentes -->
+    <div class="home-block">
+      <p class="eyebrow" data-reveal>Para ler</p>
+      <h2 class="home-title" data-reveal>Artigos recentes</h2>
+      <div class="home-grid two">
+        <a href="artigos/como-o-assessor-e-remunerado.html" class="home-card home-link" data-reveal data-hoverable>
+          <span class="home-card-meta">20 OUT 2026 · 11 min</span>
+          <h3>Como um assessor é remunerado e por que um mau profissional pode te deixar em desvantagem</h3>
+          <p>O que a própria CVM escreve sobre o conflito de interesse e o que você pode cobrar de qualquer profissional.</p>
+          <span class="home-card-cta">Ler artigo &rarr;</span>
+        </a>
+        <a href="artigos/inadimplencia-no-brasil.html" class="home-card home-link" data-reveal data-hoverable style="transition-delay:80ms">
+          <span class="home-card-meta">05 AGO 2026</span>
+          <h3>O Brasil deve. E não é porque o brasileiro é irresponsável.</h3>
+          <p>83,7 milhões de negativados, o que os números dizem sobre a dívida e o caminho de volta, passo a passo.</p>
+          <span class="home-card-cta">Ler artigo &rarr;</span>
+        </a>
+      </div>
+      <div class="home-more" data-reveal>
+        <button type="button" class="btn-text home-more-btn" data-tab-link="artigos" data-hoverable>Ver todos os artigos &rarr;</button>
+      </div>
+    </div>
+
+    <!-- Antes de escolher um assessor -->
+    <div class="home-block">
+      <div class="home-checklist" data-reveal>
+        <div>
+          <p class="eyebrow">Antes de escolher um assessor</p>
+          <h2 class="home-title">Três perguntas pra fazer a qualquer um, inclusive a mim</h2>
+        </div>
+        <ol class="home-questions">
+          <li><strong>Quanto você recebe neste produto?</strong> A resposta tem que vir em valor ou percentual.</li>
+          <li><strong>Qual é a alternativa?</strong> Se existe um produto parecido que custa menos, você precisa saber.</li>
+          <li><strong>Seu registro está na CVM?</strong> A lista de assessores é pública e qualquer pessoa pode consultar.</li>
+        </ol>
+        <a href="artigos/como-o-assessor-e-remunerado.html" class="home-checklist-link" data-hoverable>Entenda o porquê de cada uma &rarr;</a>
+      </div>
+    </div>
+
+    <!-- Eventos recentes -->
+    <div class="home-block">
+      <p class="eyebrow" data-reveal>Por onde andei</p>
+      <h2 class="home-title" data-reveal>Eventos recentes</h2>
+      <div class="home-grid two">
+        <button type="button" class="home-card home-event" data-open="event-open-fe26" data-reveal data-hoverable>
+          <span class="home-event-photo"><img src="img/fe26/fe26-01.jpg" alt="Entrada da Feira do Empreendedor 2026" loading="lazy"></span>
+          <span class="home-card-meta">OUT 2026 · Sebrae-SP</span>
+          <h3>Feira do Empreendedor 2026</h3>
+          <span class="home-card-cta">Ver fotos &rarr;</span>
+        </button>
+        <button type="button" class="home-card home-event" data-open="event-open-expert" data-reveal data-hoverable style="transition-delay:80ms">
+          <span class="home-event-photo"><img src="img/expert-xp-2026.jpg" alt="Palco principal da Expert XP 2026" loading="lazy"></span>
+          <span class="home-card-meta">JUL 2026 · São Paulo</span>
+          <h3>Expert XP 2026</h3>
+          <span class="home-card-cta">Ver fotos &rarr;</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mapeamento rápido (versão curta do quiz da aba Contato) -->
+    <div class="home-block" id="mapa-rapido-bloco">
+      <div class="quick-card" data-reveal>
+        <p class="eyebrow">Mapeamento rápido</p>
+        <h2 class="home-title">Me conta seu momento em 30 segundos</h2>
+        <p class="quick-intro">Duas perguntas e seu contato. A conversa continua no WhatsApp.</p>
+
+        <div class="quiz-question">
+          <div class="quiz-question-title">O que você quer resolver?</div>
+          <div class="quiz-options" data-quick-group="objetivo">
+            <button type="button" class="quiz-option" data-value="Começar a investir do zero">Começar do zero</button>
+            <button type="button" class="quiz-option" data-value="Organizar o que já tenho">Organizar o que já tenho</button>
+            <button type="button" class="quiz-option" data-value="Montar reserva de emergência">Reserva de emergência</button>
+            <button type="button" class="quiz-option" data-value="Planejar o longo prazo">Planejar o longo prazo</button>
+          </div>
+        </div>
+
+        <div class="quiz-question">
+          <div class="quiz-question-title">Quando pretende começar?</div>
+          <div class="quiz-options" data-quick-group="urgencia">
+            <button type="button" class="quiz-option" data-value="Agora">Agora</button>
+            <button type="button" class="quiz-option" data-value="Nos próximos 30 dias">Em até 30 dias</button>
+            <button type="button" class="quiz-option" data-value="Ainda estou pesquisando">Só pesquisando</button>
+          </div>
+        </div>
+
+        <div class="quick-fields">
+          <label class="quiz-field">
+            <span>Nome</span>
+            <input type="text" id="qq-nome" placeholder="Seu nome" autocomplete="name">
+          </label>
+          <label class="quiz-field">
+            <span>WhatsApp</span>
+            <input type="tel" id="qq-whatsapp" placeholder="(11) 90000-0000" autocomplete="tel">
+          </label>
+        </div>
+        <label class="quiz-consent">
+          <input type="checkbox" id="qq-consent">
+          <span>Concordo em ser contatado por Victor Hugo via WhatsApp com base nas informações enviadas aqui. Seus dados não são compartilhados com terceiros.</span>
+        </label>
+        <p class="quick-error" id="qq-error" role="alert" hidden></p>
+
+        <div class="quick-actions">
+          <button type="button" class="btn btn-primary" id="qq-send">Enviar pelo WhatsApp</button>
+          <button type="button" class="btn-text" data-tab-link="contato" data-hoverable>Prefiro o mapeamento completo &rarr;</button>
+        </div>
+        <p class="quiz-disclaimer">Informativo. Não substitui a análise de perfil (suitability) e não é recomendação de investimento.</p>
       </div>
     </div>
   </section>
